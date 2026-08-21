@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f5efe5">
+<title>Luis & Dani • Nosso Álbum</title>
+<meta name="description" content="25 de agosto de 2026 • Carneiros, Pernambuco. Envie suas fotos para o álbum privado de Luis e Dani.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Luis & Dani • Nosso Álbum de Casamento">
+<meta property="og:description" content="25 de agosto de 2026 • Carneiros, Pernambuco. Registre seu olhar e ajude a construir nosso álbum.">
+<meta property="og:image" content="https://raw.githubusercontent.com/lmcore-hub/igreja/main/assets/casamento/og-luis-dani-v14.jpg">
+<meta property="og:image:secure_url" content="https://raw.githubusercontent.com/lmcore-hub/igreja/main/assets/casamento/og-luis-dani-v14.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="600">
+<meta property="og:image:height" content="315">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/lmcore-hub/igreja/main/assets/casamento/og-luis-dani-v14.jpg">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#f5efe5;--paper:#fffdf9;--ink:#30352f;--muted:#747c70;--green:#4f604f;--green2:#e9eee8;--line:#e7dfd3;--gold:#b59658;--danger:#8c4238;--dangerbg:#f5e9e5}
+html{background:var(--bg)} body{margin:0;min-height:100vh;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:radial-gradient(circle at top,#fffaf1 0,var(--bg) 58%);color:var(--ink)}
+.wrap{max-width:620px;margin:0 auto;padding:18px 14px 42px}
+.card{background:rgba(255,253,249,.96);border-radius:28px;padding:20px 18px 25px;box-shadow:0 18px 50px rgba(70,65,54,.10);border:1px solid rgba(181,150,88,.16);text-align:center}
+.cover{display:block;width:min(100%,480px);height:auto;margin:0 auto 18px;border-radius:17px;box-shadow:0 10px 28px rgba(63,58,48,.13);border:1px solid rgba(181,150,88,.25)}
+.lead{font-family:Georgia,"Times New Roman",serif;font-size:22px;line-height:1.35;margin:3px auto 7px;font-weight:400}
+.helper{font-size:14px;line-height:1.5;color:var(--muted);margin:0 auto 20px;max-width:450px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;border:0;border-radius:16px;padding:17px 15px;margin:10px 0;font-size:17px;font-weight:720;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.btn:active{transform:scale(.995)} .btn:disabled{opacity:.55;cursor:not-allowed;transform:none}
+.primary{background:var(--green);color:#fff;box-shadow:0 7px 16px rgba(79,96,79,.15)} .secondary{background:var(--green2);color:#354036} .danger{background:var(--dangerbg);color:var(--danger)}
+.preview{display:none;margin-top:22px;text-align:left;border-top:1px solid var(--line);padding-top:22px} .preview h2{font-family:Georgia,serif;font-size:27px;font-weight:500;text-align:center;margin:0 0 6px} .preview-sub{text-align:center;color:var(--muted);font-size:14px;line-height:1.4;margin:0 0 15px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px} .thumb{position:relative;aspect-ratio:1/1;border-radius:15px;overflow:hidden;background:#eee} .thumb img{width:100%;height:100%;object-fit:cover;display:block} .remove{position:absolute;top:7px;right:7px;width:33px;height:33px;border:0;border-radius:50%;background:rgba(0,0,0,.72);color:#fff;font-size:20px;line-height:33px;cursor:pointer}
+.name,.field{width:100%;border:1px solid #d9d2c7;border-radius:14px;padding:14px 15px;font-size:16px;background:#fff;color:var(--ink);outline:none} .name{margin:15px 0 5px} .name:focus,.field:focus{border-color:#8c9b88;box-shadow:0 0 0 3px rgba(79,96,79,.08)}
+.status{min-height:21px;margin:9px 0 2px;font-size:14px;line-height:1.45;text-align:center} .ok{color:#315f3c} .error{color:#9b3e35}
+.privacy{display:flex;align-items:flex-start;gap:9px;background:#f3f0e9;border-radius:13px;padding:12px 13px;margin-top:17px;text-align:left;font-size:12.5px;color:#72776e;line-height:1.45}
+.footer{font-family:Georgia,serif;margin-top:24px;color:#70776b;font-size:16px;line-height:1.6} input[type=file]{display:none}
+#admin{display:none} .admin-wrap{max-width:1080px;margin:0 auto;padding:20px 16px 55px} .admin-head{text-align:center;margin-bottom:18px} .admin-cover{display:block;width:min(100%,420px);height:auto;margin:0 auto 10px;border-radius:15px;box-shadow:0 9px 24px rgba(63,58,48,.12);border:1px solid rgba(181,150,88,.24)} .sub{color:var(--muted);font-size:14px}
+.login{max-width:430px;margin:32px auto;background:var(--paper);padding:25px;border-radius:22px;box-shadow:0 12px 36px rgba(70,65,54,.10)} .login h2{font-family:Georgia,serif;font-size:27px;font-weight:500;text-align:center;margin:0 0 8px} .login .field{margin-top:8px}
+.toolbar{display:none;justify-content:space-between;align-items:center;gap:12px;margin:18px 0} .count{font-weight:700} .logout{width:auto;padding:10px 14px;background:#e9e4dc;color:#394039}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px} .item{background:#fff;border-radius:17px;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,.07)} .photoLink{display:block} .item img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover} .meta{padding:10px 11px;font-size:12.5px;color:#687064;text-align:left} .title{font-weight:800;color:#394039;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis} .who{margin-top:3px} .actions{display:flex;gap:7px;padding:0 11px 11px} .actions .btn{padding:10px 8px;margin:0;font-size:13px} .rename{background:#e9e4dc;color:#354035;flex:1} .delete{background:#f3e5e1;color:#8d392f;flex:1} .empty{text-align:center;padding:55px 20px;color:var(--muted);grid-column:1/-1}
+@media(max-width:520px){.wrap{padding:10px 8px 28px}.card{padding:16px 13px 21px;border-radius:23px}.cover{width:100%;max-height:198px;object-fit:contain;border-radius:14px;margin-bottom:16px}.lead{font-size:20px}.btn{font-size:16.5px;padding:16px 14px}.admin-cover{max-height:140px;object-fit:contain}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:370px){.cover{max-height:175px}}
+</style>
+</head>
+<body>
+<main id="guest" class="wrap"><section class="card">
+<img class="cover" src="https://raw.githubusercontent.com/lmcore-hub/igreja/main/assets/casamento/capa-luis-dani-v14.webp" alt="Luis e Dani — Nosso Álbum, 25 de agosto de 2026, Carneiros, Pernambuco" width="700" height="394" fetchpriority="high">
+<p class="lead">Você faz parte da nossa história.</p>
+<p class="helper">Tire uma foto agora ou escolha uma da sua galeria. Você poderá conferir antes e só envia se quiser.</p>
+<button class="btn primary" id="cameraBtn" type="button">📷 Tirar uma foto</button>
+<button class="btn secondary" id="galleryBtn" type="button">▧ Escolher da galeria</button>
+<input id="camera" type="file" accept="image/*" capture="environment"><input id="galleryInput" type="file" accept="image/*" multiple>
+<div id="preview" class="preview"><h2>Gostou?</h2><p class="preview-sub">Confira antes de enviar. Nada é salvo até você confirmar.</p><div id="grid" class="grid"></div><input id="name" class="name" maxlength="80" autocomplete="name" placeholder="Seu nome (opcional)"><button id="send" class="btn primary" type="button">Enviar para o álbum</button><button id="discard" class="btn danger" type="button">Descartar seleção</button><div id="status" class="status" aria-live="polite"></div></div>
+<div class="privacy"><span>🔒</span><span>As fotos enviadas ficam no álbum privado dos noivos. Outros convidados não conseguem visualizar o acervo.</span></div><div class="footer">♡<br>Obrigado por viver esse momento conosco.</div>
+</section></main>
+<main id="admin" class="admin-wrap"><header class="admin-head"><img class="admin-cover" src="https://raw.githubusercontent.com/lmcore-hub/igreja/main/assets/casamento/capa-luis-dani-v14.webp" alt="Luis e Dani — Nosso Álbum"><div class="sub">Área privada dos noivos</div></header><section id="login" class="login"><h2>Acessar álbum</h2><p class="sub" style="text-align:center">Digite o código privado.</p><input id="key" class="field" type="password" autocomplete="current-password" placeholder="Código de acesso"><button id="enter" class="btn primary">Entrar</button><div id="msg" class="status error"></div></section><div id="toolbar" class="toolbar"><div id="count" class="count"></div><button id="logout" class="btn logout">Sair</button></div><section id="albumGallery" class="gallery"></section></main>
+<script>
+const SUPABASE_URL='https://nefqcrrpmtebmmqdxtka.supabase.co';
+const SUPABASE_KEY='sb_publishable_Dh5_ogj0YlMZJD-iyAutRg_AJ7AzJpE';
+const BUCKET='casamento-luis-dani-2026';
+const EVENT_PREFIX='FvfhzWBHy6sbIEyuAOl69DJ6';
+const ADMIN_API='https://nefqcrrpmtebmmqdxtka.supabase.co/functions/v1/casamento-album-api';
+const isAdmin=new URLSearchParams(location.search).get('album')==='privado';
+if(isAdmin){document.getElementById('guest').style.display='none';document.getElementById('admin').style.display='block';document.title='Álbum Privado • Luis & Dani';initAdmin();}else{initGuest();}
+function initGuest(){
+let files=[];const camera=document.getElementById('camera'),gallery=document.getElementById('galleryInput'),preview=document.getElementById('preview'),grid=document.getElementById('grid'),status=document.getElementById('status'),send=document.getElementById('send'),discard=document.getElementById('discard'),nameInput=document.getElementById('name');
+document.getElementById('cameraBtn').onclick=()=>camera.click();document.getElementById('galleryBtn').onclick=()=>gallery.click();camera.onchange=gallery.onchange=picked;
+function picked(e){const chosen=[...e.target.files].filter(f=>f.type.startsWith('image/'));if(!chosen.length)return;files=chosen;renderPreview();preview.style.display='block';status.textContent='';status.className='status';setTimeout(()=>preview.scrollIntoView({behavior:'smooth',block:'start'}),60);e.target.value='';}
+function renderPreview(){grid.innerHTML='';files.forEach((file,index)=>{const item=document.createElement('div');item.className='thumb';const img=document.createElement('img');img.alt='Pré-visualização';const url=URL.createObjectURL(file);img.src=url;img.onload=()=>URL.revokeObjectURL(url);const remove=document.createElement('button');remove.className='remove';remove.type='button';remove.textContent='×';remove.onclick=()=>{files.splice(index,1);files.length?renderPreview():clearSelection();};item.append(img,remove);grid.append(item);});send.textContent=files.length===1?'Enviar esta foto':`Enviar ${files.length} fotos`;}
+function clearSelection(){files=[];grid.innerHTML='';preview.style.display='none';status.textContent='';send.textContent='Enviar para o álbum';} discard.onclick=clearSelection;
+function safeName(name){return name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-zA-Z0-9._-]/g,'-').replace(/-+/g,'-').slice(0,80);}
+async function uploadFile(file,index){const ext=(file.name.split('.').pop()||'jpg').toLowerCase().replace(/[^a-z0-9]/g,'')||'jpg';const base=safeName(file.name.replace(/\.[^.]+$/,''))||'foto';const id=crypto.randomUUID?crypto.randomUUID():Date.now()+'-'+Math.random().toString(36).slice(2);const path=`${EVENT_PREFIX}/convidados/${new Date().toISOString().slice(0,10)}/${id}-${index}-${base}.${ext}`;const up=await fetch(`${SUPABASE_URL}/storage/v1/object/${BUCKET}/${encodeURI(path)}`,{method:'POST',headers:{apikey:SUPABASE_KEY,'Content-Type':file.type||'application/octet-stream','x-upsert':'false'},body:file});if(!up.ok)throw new Error(await up.text());const meta=await fetch(`${SUPABASE_URL}/rest/v1/casamento_fotos`,{method:'POST',headers:{apikey:SUPABASE_KEY,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({storage_path:path,convidado_nome:nameInput.value.trim()||null,mime_type:file.type||null,tamanho_bytes:file.size||null})});if(!meta.ok)throw new Error(await meta.text());}
+send.onclick=async()=>{if(!files.length)return;const confirmed=[...files];send.disabled=discard.disabled=true;status.className='status';try{for(let i=0;i<confirmed.length;i++){status.textContent=`Enviando ${i+1} de ${confirmed.length}...`;await uploadFile(confirmed[i],i+1);}status.className='status ok';status.textContent=confirmed.length===1?'✓ Foto enviada para o álbum!':'✓ Fotos enviadas para o álbum!';files=[];grid.innerHTML='';send.textContent='Enviar para o álbum';setTimeout(()=>{preview.style.display='none';status.textContent='';},1800);}catch(e){console.error(e);status.className='status error';status.textContent='Não foi possível concluir o envio. Tente novamente.';}finally{send.disabled=discard.disabled=false;}};
+}
+function initAdmin(){
+const login=document.getElementById('login'),key=document.getElementById('key'),enter=document.getElementById('enter'),msg=document.getElementById('msg'),gallery=document.getElementById('albumGallery'),toolbar=document.getElementById('toolbar'),count=document.getElementById('count');let albumKey='';
+async function api(method,body){const r=await fetch(ADMIN_API,{method,headers:{'x-album-key':albumKey,'Content-Type':'application/json'},body:body?JSON.stringify(body):undefined});if(r.status===401)throw new Error('Código inválido.');if(!r.ok)throw new Error('Não foi possível concluir a operação.');return r.json();}
+async function load(k){albumKey=k||albumKey;enter.disabled=true;msg.textContent='Carregando...';try{const d=await api('GET');sessionStorage.setItem('albumKey',albumKey);login.style.display='none';toolbar.style.display='flex';msg.textContent='';count.textContent=`${d.total} foto${d.total===1?'':'s'}`;render(d.items);}catch(e){msg.textContent=e.message;sessionStorage.removeItem('albumKey');}finally{enter.disabled=false;}}
+function render(items){gallery.innerHTML='';if(!items.length){gallery.innerHTML='<div class="empty">Ainda não há fotos enviadas.</div>';return;}items.forEach(x=>{const card=document.createElement('article');card.className='item';const a=document.createElement('a');a.className='photoLink';a.href=x.signed_url;a.target='_blank';a.rel='noopener';const img=document.createElement('img');img.src=x.signed_url;img.loading='lazy';a.append(img);const meta=document.createElement('div');meta.className='meta';const title=document.createElement('div');title.className='title';title.textContent=x.nome_foto||'Sem nome';const who=document.createElement('div');who.className='who';who.textContent=(x.convidado_nome||'Convidado')+' • '+new Date(x.created_at).toLocaleString('pt-BR');meta.append(title,who);const actions=document.createElement('div');actions.className='actions';const ren=document.createElement('button');ren.className='btn rename';ren.textContent='Renomear';ren.onclick=async()=>{const novo=prompt('Novo nome para a foto:',x.nome_foto||'');if(!novo||!novo.trim())return;try{await api('PATCH',{id:x.id,nome_foto:novo.trim()});await load(albumKey);}catch(e){alert(e.message);}};const del=document.createElement('button');del.className='btn delete';del.textContent='Excluir';del.onclick=async()=>{if(!confirm('Excluir esta foto definitivamente?'))return;try{await api('DELETE',{id:x.id});await load(albumKey);}catch(e){alert(e.message);}};actions.append(ren,del);card.append(a,meta,actions);gallery.append(card);});}
+enter.onclick=()=>{const k=key.value.trim();if(k)load(k);};key.addEventListener('keydown',e=>{if(e.key==='Enter')enter.click();});document.getElementById('logout').onclick=()=>{sessionStorage.removeItem('albumKey');location.reload();};const saved=sessionStorage.getItem('albumKey');if(saved)load(saved);
+}
+</script>
+</body></html>
